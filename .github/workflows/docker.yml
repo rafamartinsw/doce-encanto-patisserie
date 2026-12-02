@@ -31,5 +31,5 @@ jobs:
           context: .
           push: true
           tags: |
-            rafamartinsw/doce-encanto-patisserie:latest
-            rafamartinsw/doce-encanto-patisserie:${{ github.run_number }}
+            ${{ secrets.DOCKERHUB_USERNAME }}/doce-encanto-patisserie:latest
+            ${{ secrets.DOCKERHUB_USERNAME }}/doce-encanto-patisserie:${{github.run_number}}
